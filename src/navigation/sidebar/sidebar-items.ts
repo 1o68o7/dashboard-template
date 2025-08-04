@@ -15,6 +15,19 @@ import {
   Banknote,
   Gauge,
   GraduationCap,
+  Shield,
+  UserCheck,
+  Activity,
+  Database,
+  Settings,
+  FileText,
+  AlertTriangle,
+  Monitor,
+  Key,
+  Building,
+  UserPlus,
+  CreditCard,
+  Bell,
   type LucideIcon,
 } from "lucide-react";
 
@@ -91,6 +104,120 @@ export const sidebarItems: NavGroup[] = [
   },
   {
     id: 2,
+    label: "🔐 Superadmin",
+    items: [
+      {
+        title: "Dashboard Général",
+        url: "/superadmin/dashboard",
+        icon: Shield,
+      },
+      {
+        title: "Utilisateurs & Sessions",
+        url: "/superadmin/users",
+        icon: Users,
+      },
+      {
+        title: "Historique Connexions",
+        url: "/superadmin/connections",
+        icon: Activity,
+      },
+      {
+        title: "Licences & Plans",
+        url: "/superadmin/licenses",
+        icon: CreditCard,
+      },
+      {
+        title: "Logs Collectés",
+        url: "/superadmin/logs",
+        icon: Database,
+      },
+      {
+        title: "Surveillance Sécurité",
+        url: "/superadmin/security",
+        icon: AlertTriangle,
+      },
+      {
+        title: "Monitoring Infra",
+        url: "/superadmin/monitoring",
+        icon: Monitor,
+      },
+      {
+        title: "API Keys & Webhooks",
+        url: "/superadmin/api-keys",
+        icon: Key,
+      },
+      {
+        title: "Logs Système",
+        url: "/superadmin/system-logs",
+        icon: FileText,
+      },
+    ],
+  },
+  {
+    id: 3,
+    label: "👤 Utilisateur",
+    items: [
+      {
+        title: "Dashboard Principal",
+        url: "/user/dashboard",
+        icon: LayoutDashboard,
+      },
+      {
+        title: "Profil & Compte",
+        url: "/user/profile",
+        icon: UserCheck,
+        subItems: [
+          { title: "Informations Personnelles", url: "/user/profile/personal" },
+          { title: "Plan & Consommation", url: "/user/profile/plan" },
+          { title: "Facturation", url: "/user/profile/billing" },
+          { title: "Préférences", url: "/user/profile/preferences" },
+        ],
+      },
+      {
+        title: "Configuration Sites",
+        url: "/user/sites",
+        icon: Settings,
+      },
+      {
+        title: "Suivi des Flux",
+        url: "/user/logs",
+        icon: Activity,
+      },
+      {
+        title: "Alertes & Notifications",
+        url: "/user/alerts",
+        icon: Bell,
+      },
+      {
+        title: "Logs Bruts",
+        url: "/user/raw-logs",
+        icon: Database,
+      },
+    ],
+  },
+  {
+    id: 4,
+    label: "🏢 Agence",
+    items: [
+      {
+        title: "Gestion Équipe",
+        url: "/agency/team",
+        icon: UserPlus,
+      },
+      {
+        title: "Vue Consolidée",
+        url: "/agency/consolidated",
+        icon: Building,
+      },
+      {
+        title: "Switch Client/Site",
+        url: "/agency/switch",
+        icon: SquareArrowUpRight,
+      },
+    ],
+  },
+  {
+    id: 5,
     label: "Pages",
     items: [
       {
@@ -149,7 +276,7 @@ export const sidebarItems: NavGroup[] = [
     ],
   },
   {
-    id: 3,
+    id: 6,
     label: "Misc",
     items: [
       {
